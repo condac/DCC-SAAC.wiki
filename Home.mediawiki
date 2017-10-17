@@ -106,29 +106,4 @@ Welcome to the DCC-SAAC wiki!
 | 
 | 
 
-
 |}
-
-# All pins
-
-    0 serial
-    1 serial
-    2 Man/auto switch
-    3 Start/Stop switch
-    4 DCC signal
-    5 DCC PWM
-    6 Station 1
-    7 Station 2
-    8 Pre station 1
-    9 Pre station 2
-    10
-    11 Park 1
-    12 Park 2
-    13 LED
-Analog
-    0 Gas 1
-    1 Gas 2
-    2 Current sense
-    3
-    4
-    5 Overload LED
