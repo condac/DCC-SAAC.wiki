@@ -22,7 +22,7 @@ Welcome to the DCC-SAAC wiki!
 | 
 |- 
 | 3
-| 
+| Ch.A PWM
 | 
 | 
 |- 
@@ -47,42 +47,42 @@ Welcome to the DCC-SAAC wiki!
 | 
 |- 
 | 8
-| 
+| Ch.B Brake
 | RS
 | 
 |- 
 | 9
-| 
+| Ch.A Brake
 | E
 | 
 |- 
 | 10
 | 
-| 
+| Backlight
 | 
 |- 
 | 11
-| 
+| Ch.B PWM
 | 
 | 
 |- 
 | 12
-| 
+| Ch.A Dir
 | 
 | 
 |- 
 | 13
-| 
+| Ch.B Dir
 | 
 | 
 |- 
 | A0
-| 
-| 
+| Ch.A Current
+| Buttons
 | 
 |- 
 | A1
-| 
+| Ch.B Current
 | 
 | 
 |- 
