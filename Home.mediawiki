@@ -1,0 +1,134 @@
+Welcome to the DCC-SAAC wiki!
+{| style="font-size:50%" cellpadding="0"
+! Pin
+! Motor Shield
+! LCD Shield
+! other
+
+|- 
+| 0
+| 
+| 
+| 
+|- 
+| 1
+| 
+| 
+| 
+|- 
+| 2
+| 
+| 
+| 
+|- 
+| 3
+| 
+| 
+| 
+|- 
+| 4
+| 
+| DB4
+| 
+|- 
+| 5
+| 
+| DB5
+| 
+|- 
+| 6
+| 
+| DB6
+| 
+|- 
+| 7
+| 
+| DB7
+| 
+|- 
+| 8
+| 
+| RS
+| 
+|- 
+| 9
+| 
+| E
+| 
+|- 
+| 10
+| 
+| 
+| 
+|- 
+| 11
+| 
+| 
+| 
+|- 
+| 12
+| 
+| 
+| 
+|- 
+| 13
+| 
+| 
+| 
+|- 
+| A0
+| 
+| 
+| 
+|- 
+| A1
+| 
+| 
+| 
+|- 
+| A2
+| 
+| 
+| 
+|- 
+| A3
+| 
+| 
+| 
+|- 
+| A4
+| 
+| 
+| 
+|- 
+| A5
+| 
+| 
+| 
+
+
+|}
+
+# All pins
+
+    0 serial
+    1 serial
+    2 Man/auto switch
+    3 Start/Stop switch
+    4 DCC signal
+    5 DCC PWM
+    6 Station 1
+    7 Station 2
+    8 Pre station 1
+    9 Pre station 2
+    10
+    11 Park 1
+    12 Park 2
+    13 LED
+Analog
+    0 Gas 1
+    1 Gas 2
+    2 Current sense
+    3
+    4
+    5 Overload LED
