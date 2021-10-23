@@ -21,7 +21,7 @@ Welcome to the DCC-SAAC wiki!
 | 2
 | 
 | 
-| 
+| STROBE_TM
 |- 
 | 3
 | Ch.A PWM
@@ -71,7 +71,7 @@ Welcome to the DCC-SAAC wiki!
 | 12
 | Ch.A Dir
 | 
-| 
+| CLOCK_TM
 |- 
 | 13
 | Ch.B Dir
@@ -91,13 +91,15 @@ Welcome to the DCC-SAAC wiki!
 | A2
 | 
 | 
-| 
+| DIO_TM
 
 |- 
 | A3
 | 
 | 
 | 
+| 
+| IR
 
 |- 
 | A4
