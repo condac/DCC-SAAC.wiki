@@ -3,6 +3,8 @@ Welcome to the DCC-SAAC wiki!
 ! Pin
 ! Motor Shield
 ! LCD Shield
+! TM1638 Buttons
+! Throttle Pots
 ! other
 
 |- 
