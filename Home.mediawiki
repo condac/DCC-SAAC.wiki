@@ -92,20 +92,23 @@ Welcome to the DCC-SAAC wiki!
 | 
 | 
 | 
+
 |- 
 | A3
 | 
 | 
 | 
+
 |- 
 | A4
 | 
 | 
 | 
+| Throttle 1
 |- 
 | A5
 | 
 | 
 | 
-
+| Throttle 2
 |}
